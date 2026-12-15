@@ -1,4 +1,4 @@
-# StudentFlow – Personal Study Planner
+# StudentFlow - Personal Study Planner
 
 ## Overview
 StudentFlow is a web-based application designed to help university students organize academic tasks, manage deadlines, and monitor their study progress.
