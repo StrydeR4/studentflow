@@ -2,7 +2,7 @@
 ## StudentFlow - Personal Study Planner
 
 **Project Type:** Individual Web Application  
-**Competition Track:** Track B – Engineering Governance & Zero-Defect Challenge  
+**Competition Track:** Track B - Engineering Governance & Zero-Defect Challenge  
 **Project Owner:** Individual Student Developer  
 **Version:** 1.0
 
