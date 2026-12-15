@@ -1,5 +1,5 @@
 # AGREED MVP
-## StudentFlow – Personal Study Planner
+## StudentFlow - Personal Study Planner
 
 ### 1. MVP Overview
 
